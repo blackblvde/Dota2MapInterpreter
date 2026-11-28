@@ -53,5 +53,5 @@ EXE собирается в один файл: приложение, OCR-мод�
 
 - [Twitch — Blacksblade](https://www.twitch.tv/blacksblade)
 - [Telegram — @FenynD](https://t.me/FenynD)
-- Discord: `blackblvde` (кнопка в меню скопирует имя)
+- Discord: `blackblvde`
 - [GitHub — blackblvde](https://github.com/blackblvde)
