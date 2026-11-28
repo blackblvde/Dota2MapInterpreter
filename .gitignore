@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local Python runtimes
+.venv/
+.venv-*/
+.python/
+
+# Build output and PyInstaller intermediates
+build/
+dist/
+*.spec
+
+# Local/editor files
+.vscode/
+.idea/
+.env
+*.log
+.DS_Store
+Thumbs.db
