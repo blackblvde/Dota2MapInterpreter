@@ -13,6 +13,11 @@
 В настройках имеется пауза между рисунком и распознаванием, самое идеальное на данный момент это 4 и 6 
 <img width="1041" height="734" alt="image" src="https://github.com/user-attachments/assets/9b0a67f4-e85b-4c7e-99ed-239acc698550" />
 
+
+## VirusTotal
+https://www.virustotal.com/gui/file/1a174b68a4178f987c11def92c80bcf40bdae3aeb54fce0c2a4563c90085690e?nocache=1
+<img width="2559" height="1316" alt="image" src="https://github.com/user-attachments/assets/be3b3e94-ff40-45a6-bed8-ccfa0880e822" />
+
 ## Что умеет
 
 - Распознавать рукописный текст на русском и английском.
